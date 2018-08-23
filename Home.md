@@ -1,4 +1,4 @@
-enum {
+`enum {
 	 //  = 2,	// Error parsing: Empty enum name
 	DESTRUCTENGINE = 2,
 	DESTRUCTDEFAULT = 6,
@@ -234,4 +234,4 @@ class cfgWeapons {
 			hiddenSelections[] = {"camo"};
 		};
 	};
-};
+};`
